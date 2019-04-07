@@ -13,4 +13,4 @@ TBD, I guess it will last for 2 weeks?
 62. Unique Paths
 63. Unique Paths II
 64. Minimum Path Sum
-70 Climb Stairs
+70. Climb Stairs
