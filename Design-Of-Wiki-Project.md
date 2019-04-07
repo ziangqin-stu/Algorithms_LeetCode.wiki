@@ -1,7 +1,7 @@
 Welcome to the Algorithms_LeetCode wiki!
 
 ## The Purpose of this Wiki
-I plan to create an e-book to record my algorithm practice which is commenced under the intention of find a job at the end of this year.
+I plan to create an e-book to record my algorithm practice which is commenced under the intention of finding a job at the end of this year.
 
 ## Plan of Algorithm Practice 
 I plan to go through LeetCode under the order of different topic. I am now not prepared a well defined schedule, but I will work on this and I start with "DP" topic at the beginning.
